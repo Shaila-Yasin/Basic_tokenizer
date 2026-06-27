@@ -1,4 +1,4 @@
-````markdown
+
 # Text Cleaner and Basic Tokenizer
 
 A beginner-friendly Natural Language Processing (NLP) project that implements a complete text preprocessing pipeline from scratch using Python, Regular Expressions, and NLTK.
@@ -87,7 +87,7 @@ I LOVE Python!!! Visit https://python.org. I have 2 books.
 ### Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Shaila-Yasin/Basic_tokenizer.git
 ```
 
 ### Install dependencies
